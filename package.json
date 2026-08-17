@@ -1,0 +1,9 @@
+{
+  "name": "quiet",
+  "private": true,
+  "type": "module",
+  "description": "Felipe's personal LinkedIn board: capture the logged-in Home feed, rank by mood and intent.",
+  "scripts": {
+    "test": "node --test contract/types.test.js board/ranker.test.js extension/adapters/linkedin/capture.test.js"
+  }
+}

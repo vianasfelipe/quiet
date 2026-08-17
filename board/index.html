@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quiet</title>
+    <link rel="stylesheet" href="board.css" />
+  </head>
+  <body>
+    <header class="mast">
+      <p class="kicker">Quiet</p>
+      <h1>Only the few posts you might act on.</h1>
+      <p class="lede">
+        Capture the Home feed already on screen. Set today’s mood. Everything else stays hidden.
+        Quiet never posts, likes, or writes to LinkedIn.
+      </p>
+    </header>
+
+    <section class="intent" aria-label="Today">
+      <div class="field">
+        <span class="label">Mood</span>
+        <div class="moods" role="radiogroup" aria-label="Mood">
+          <label><input type="radio" name="mood" value="lurk" checked /> Lurk</label>
+          <label><input type="radio" name="mood" value="learn" /> Learn</label>
+          <label><input type="radio" name="mood" value="engage" /> Engage</label>
+        </div>
+      </div>
+      <label class="field">
+        <span class="label">Looking for</span>
+        <textarea
+          id="looking-for"
+          rows="2"
+          placeholder="staff engineer, climate, people I’d actually email"
+        ></textarea>
+      </label>
+      <div class="actions">
+        <button id="capture" type="button">Capture this feed</button>
+        <p id="status" class="status" role="status"></p>
+      </div>
+    </section>
+
+    <section class="results" aria-live="polite">
+      <div class="results-head">
+        <h2>Act on</h2>
+        <p id="tally" class="tally"></p>
+      </div>
+      <div id="cards"></div>
+    </section>
+
+    <script type="module" src="board.js"></script>
+  </body>
+</html>
