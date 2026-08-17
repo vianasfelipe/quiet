@@ -1,0 +1,240 @@
+:root {
+  color-scheme: dark;
+  --bg: #121411;
+  --bg-elev: #1b201c;
+  --line: #2c342f;
+  --text: #eceae3;
+  --muted: #8f968c;
+  --gold: #cbb889;
+  --gold-dim: #8a7d55;
+  --fail: #e0b4a0;
+  --ok: #b7c9a8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font: 15px/1.45 "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+}
+
+body {
+  padding: 20px 18px 32px;
+}
+
+.mast h1 {
+  margin: 0 0 8px;
+  font-size: 1.45rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.kicker {
+  margin: 0 0 10px;
+  color: var(--gold);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.lede {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.intent {
+  margin-top: 22px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  background: var(--bg-elev);
+}
+
+.field {
+  display: block;
+  margin-bottom: 12px;
+}
+
+.label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--muted);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.moods {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.moods label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.moods label:has(input:checked) {
+  border-color: var(--gold-dim);
+  color: var(--text);
+  background: #252b26;
+}
+
+.moods input {
+  accent-color: var(--gold);
+}
+
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  background: #121411;
+  color: var(--text);
+  font: inherit;
+  resize: vertical;
+}
+
+textarea:focus,
+button:focus-visible,
+.moods label:has(input:focus-visible) {
+  outline: 1px solid var(--gold-dim);
+  outline-offset: 1px;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+button {
+  appearance: none;
+  padding: 9px 12px;
+  border: 1px solid var(--gold-dim);
+  background: transparent;
+  color: var(--gold);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #252b26;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+button.primary {
+  background: var(--gold);
+  color: #161814;
+}
+
+.status {
+  margin: 0;
+  min-height: 1.3em;
+  color: var(--muted);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.8rem;
+}
+
+.status.fail {
+  color: var(--fail);
+}
+
+.status.ok {
+  color: var(--ok);
+}
+
+.results {
+  margin-top: 22px;
+}
+
+.results-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.results-head h2 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.tally {
+  margin: 0;
+  color: var(--muted);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.75rem;
+}
+
+.card {
+  margin-bottom: 10px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  background: var(--bg-elev);
+}
+
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+  color: var(--muted);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.75rem;
+}
+
+.card-author {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.card-text {
+  margin: 0 0 10px;
+  white-space: pre-wrap;
+}
+
+.card-why {
+  margin: 0 0 10px;
+  color: var(--gold-dim);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.72rem;
+}
+
+.empty {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.fail-box {
+  padding: 12px;
+  border: 1px solid #5a3d34;
+  color: var(--fail);
+  background: #211816;
+}
